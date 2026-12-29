@@ -5,7 +5,7 @@ Android sample application for this end-to-end example can be found [here][1]
 ## Running the android application
 
 - Clone [this github project][2], if not already done.
-- On your android studio, open project my selecting the `example-android` directory inside the cloned project.
+- On your android studio, open project by selecting the `example-android` directory inside the cloned project.
 - Execute command `./gradlew installDebug` to run the application.
 
 ## Interface

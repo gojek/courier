@@ -5,7 +5,7 @@ iOS sample application for this end-to-end example can be found [here][1]
 ![image demo](./../static/img/ios-example.jpg)
 
 There are 2 flows that you can choose:
-1. E2E, provide username and room code to connect. Subscription will be made to `chat/{room_code}/receive` topic and published message will be send to `chat/{username}/send\` topic.
+1. E2E, provide username and room code to connect. Subscription will be made to `chat/{room_code}/receive` topic and published message will be sent to `chat/{username}/send` topic.
 2. Normal: Standard MQTT Flow, you can add subscriptions and publish to any topic(s).
 
 ## Steps

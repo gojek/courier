@@ -48,7 +48,7 @@ export default function Home(): JSX.Element {
                 title: 'Quality of Service',
                 content: (
                   <div>
-                    Supports three QoS delivery levels: 0 (atmost once), 1 (atleast once) and 2 (exactly once)
+                    Supports three QoS delivery levels: 0 (at most once), 1 (at least once) and 2 (exactly once)
                   </div>
                 ),
               },
