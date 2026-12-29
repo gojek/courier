@@ -6,13 +6,13 @@ In this example, we are going to use Courier library for all client(Android & iO
 
 ## Components
 
-- **Broker** - For the purpose of this tutorial, you can either can use the [HiveMQ](https://www.hivemq.com/public-mqtt-broker/) public broker or setup your own MQTT broker.
+- **Broker** - For the purpose of this tutorial, you can either use the [HiveMQ](https://www.hivemq.com/public-mqtt-broker/) public broker or set up your own MQTT broker.
 
-- **Android application** - Check [this tutorial](AndroidSetup) on how to setup the android application
+- **Android application** - Check [this tutorial](AndroidSetup) on how to set up the android application
 
-- **iOS application** - Check [this tutorial](iOSSetup) on how to setup the iOS application
+- **iOS application** - Check [this tutorial](iOSSetup) on how to set up the iOS application
 
-- **Backend application** - Check [this tutorial](GoSetup) on how to setup the backend application
+- **Backend application** - Check [this tutorial](GoSetup) on how to set up the backend application
 
 ## Flow Diagram
 
